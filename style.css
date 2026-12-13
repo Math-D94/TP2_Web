@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#cont-grid {
+  background-color: rgb(180, 214, 244);
+  display: grid;
+  grid-template-columns: 200px auto;
+  grid-template-rows: 130px auto 165px;
+  gap: 4px;
+}
+
+/* Aside */
+
+aside {
+  background-color: #00bfae;
+  grid-column-start: 1;
+  grid-column-end: 2;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+aside li {
+  margin-bottom: 75px;
+  margin-top: 70px;
+  margin-left: 40px;
+}
+
+/* Main */
+
+main {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-row-start: 2;
+  grid-row-end: 3;
+}
+
+main::selection {
+  background-color: rgb(60, 159, 78);
+  color: rgb(202, 202, 202);
+}
+
+/* Liens */
+
+a {
+  text-decoration: none;
+  color: #07364d;
+  font-weight: bold;
+}
+
+/* Header */
+
+header {
+  background-color: #3357ff;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 1;
+  grid-row-end: 2;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  padding-top: 20px;
+}
+
+header img {
+  width: 2%;
+  margin-top: 15px;
+  border-radius: 20%;
+  object-fit: cover;
+  border: 2px solid black;
+}
+
+img {
+  width: 200px;
+}
+
+/* Section 1 */
+
+#GD {
+  background-color: #4caf50;
+  margin-bottom: 4px;
+}
+
+#cont1-img-p {
+  /* background-color: greenyellow; */
+  height: 380px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+#GD img {
+  width: 400px;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+#GD h2 {
+  text-align: center;
+  padding-top: 30px;
+}
+
+#GD p {
+  width: 70%;
+  margin: 0 auto;
+  text-indent: 30px;
+}
+
+/* Section 2 */
+
+#experience {
+  background-color: #00b0ff;
+  margin-bottom: 4px;
+}
+
+#experience h2 {
+  text-align: center;
+  padding-top: 30px;
+}
+
+#experience p {
+  width: 75%;
+  text-indent: 30px;
+  padding-left: 50px;
+}
+
+#experience iframe {
+  width: 400px;
+  padding-right: 50px;
+}
+
+#cont2-p-video {
+  /* background-color: rgb(183, 135, 228); */
+  height: 380px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+/* Section 3 */
+
+#jeux {
+  background-color: #028847;
+  margin-bottom: 4px;
+}
+
+#jeux p {
+  width: 60%;
+  padding-left: 400px;
+  text-indent: 30px;
+}
+
+#jeux h2 {
+  text-align: center;
+  padding-top: 30px;
+}
+
+#cont3-tableau-p {
+  /* background-color: rgb(205, 173, 134); */
+  height: 380px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+/* Tableau */
+
+table {
+  background-color: rgb(133, 192, 244);
+  width: 500px;
+  margin-left: 50px;
+  border-collapse: collapse;
+  border: 1px solid black;
+}
+
+caption {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+th {
+  background-color: rgb(175, 251, 149);
+  padding: 10px;
+  text-align: left;
+  border: 1px solid black;
+}
+
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(157, 253, 251);
+}
+
+tfoot td {
+  text-align: right;
+  background-color: rgb(175, 251, 149);
+}
+
+/* Section 4 */
+
+#apressortie {
+  background-color: #288da4;
+}
+
+#apressortie img {
+  width: 230px;
+  border: 2px solid black;
+  transition: transform 2s;
+}
+
+#apressortie p {
+  width: 80%;
+  margin: 0 auto;
+  text-indent: 30px;
+}
+
+#cont4-h2 {
+  text-align: center;
+  padding-top: 30px;
+  margin-bottom: 10px;
+}
+
+#cont4-p-img-form {
+  /* background-color: rgb(66, 66, 240); */
+  height: 550px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+}
+
+#cont4-img-form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+#cont4-img {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+}
+
+/* Transformation et transitions */
+
+#img-1-9:hover img {
+  transform: scale(3) rotate(360deg);
+  cursor: pointer;
+  transition: transform 2s;
+}
+
+#img-2-0:hover img {
+  transform: scale(3) rotate(360deg);
+  cursor: pointer;
+  transition: transform 2s;
+}
+
+#img-2-1:hover img {
+  transform: scale(3) rotate(360deg);
+  cursor: pointer;
+  transition: transform 2s;
+}
+
+#img-2-2:hover img {
+  transform: scale(3) rotate(360deg);
+  cursor: pointer;
+  transition: transform 2s;
+}
+
+/* Formulaire */
+
+.formulaire-contact {
+  background-color: rgb(107, 47, 121);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 4px 4px 4px rgb(28, 28, 28);
+}
+
+.formulaire-contact h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.champ {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 2px;
+  width: 70%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border: 2px solid black;
+}
+
+button {
+  width: 50%;
+  padding: 2px;
+  background-color: rgb(132, 132, 224);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: rgb(92, 101, 228);
+}
+
+/* Footer */
+
+footer {
+  background-color: #598508;
+  grid-column-start: 1;
+  grid-column-end: 3;
+  grid-row-start: 3;
+  grid-row-end: 4;
+}
+
+h3 {
+  font-size: 23px;
+  padding-top: 15px;
+  padding-bottom: 25px;
+  text-align: center;
+}
+
+#cont5-liens-icons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.liens {
+  display: flex;
+  flex-direction: column;
+  font-size: large;
+}
+
+#icons {
+  font-size: 20px;
+}
+
+/* Polices */
+
+.orbitron-policeh1 {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+h1, h2, h3, caption{
+  font-family: Orbitron;
+}
+
+.russo-one-regular {
+  font-family: "Russo One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.fredoka-p {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+p, li{
+  font-family: Fredoka;
+}
